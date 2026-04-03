@@ -1,0 +1,136 @@
+.NavBar {
+  width: 1440px;
+  height: 100px;
+  border: 1px solid white;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.kol1 {
+  margin-left: 30px;
+  color: white;
+  font-family: "Dancing Script";
+  font-weight: 700;
+}
+
+.for-navbar {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.kol2 {
+  color: white;
+  margin-right: 20px;
+}
+
+.info {
+  text-decoration: none;
+  margin: auto;
+}
+
+.kol3 {
+  margin-right: 20px;
+}
+
+.kol4 {
+  color: white;
+  font-size: 30px;
+  margin: auto;
+  margin-right: 10px;
+}
+
+.kol5 {
+  color: white;
+  font-size: 30px;
+  margin: auto;
+  margin-right: 30px;
+}
+
+/*  */
+
+.conr-for-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.mconr1 {
+  width: 400px;
+  height: 100px;
+  margin-top: 10px;
+}
+
+.lol1 {
+  color: white;
+  size: 10px;
+}
+
+.lol2 {
+  color: white;
+}
+
+.mconr2 {
+  width: 300px;
+  height: 300px;
+  border: 1px solid white;
+  margin: 0;
+  margin-left: 100px;
+}
+
+.lol3 {
+  width: 300px;
+  height: 300px;
+}
+
+/*  */
+
+.pol4 {
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+}
+
+.mconr3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.pol5 {
+  width: 450px;
+  height: 250px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+.pol6 {
+  width: 200px;
+  height: 250px;
+  border-radius: 20px;
+}
+
+.pol7 {
+  width: 450px;
+  height: 250px;
+  border-radius: 20px;
+  margin-right: 10px;
+  border: 1px white solid;
+  margin-left: 10px;
+}
+
+.mconr4 {
+  margin: auto;
+  width: 800px;
+}
+
+.pol8 {
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+}
